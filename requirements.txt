@@ -1,0 +1,12 @@
+# Creative Brief Generator Agent — Dependencies
+# Install: uv pip install -r requirements.txt (recommended)
+
+openai>=1.55.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+pydantic>=2.8.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+aiohttp>=3.10.0
+tenacity>=9.0.0
+python-dotenv>=1.0.0
